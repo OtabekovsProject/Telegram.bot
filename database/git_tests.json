@@ -1,0 +1,996 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "GIT nima?",
+      "options": [
+        "Versiyani boshqarish tizimi",
+        "Matn muharriri",
+        "Ma'lumotlar bazasi",
+        "Brauzer"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 2,
+      "question": "git init buyrug'i vazifasi?",
+      "options": [
+        "Faylni qo'shish",
+        "Yangi repository yaratish",
+        "Commit qilish",
+        "Push qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "question": "git add vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Commit qilish",
+        "Push qilish",
+        "Fayllarni staging ga qo'shish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 4,
+      "question": "git commit vazifasi?",
+      "options": [
+        "O'zgarishlarni saqlash",
+        "Faylni qo'shish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "question": "git status vazifasi?",
+      "options": [
+        "Holat ko'rsatish",
+        "Commit qilish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 6,
+      "question": "git log vazifasi?",
+      "options": [
+        "Faylni qo'shish",
+        "Commit tarixini ko'rsatish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "question": "git push vazifasi?",
+      "options": [
+        "Add qilish",
+        "Pull qilish",
+        "Commit qilish",
+        "Remote repositoryga yuborish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 8,
+      "question": "git pull vazifasi?",
+      "options": [
+        "Add qilish",
+        "Push qilish",
+        "Commit qilish",
+        "Remote dan olish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 9,
+      "question": "git clone vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Yangi repo yaratish",
+        "Push qilish",
+        "Repositoryni nusxalash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 10,
+      "question": "git branch vazifasi?",
+      "options": [
+        "Commit qilish",
+        "Branchlar bilan ishlash",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "question": "git checkout vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Commit qilish",
+        "Push qilish",
+        "Branchni almashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 12,
+      "question": "git merge vazifasi?",
+      "options": [
+        "Branchlarni birlashtirish",
+        "Ajratish",
+        "O'chirish",
+        "Yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "question": "git remote vazifasi?",
+      "options": [
+        "Add qilish",
+        "Local ishlash",
+        "Commit qilish",
+        "Remote repositorylar bilan ishlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 14,
+      "question": "git config vazifasi?",
+      "options": [
+        "Push qilish",
+        "Commit qilish",
+        "Sozlamalarni boshqarish",
+        "Pull qilish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 15,
+      "question": "git diff vazifasi?",
+      "options": [
+        "Farqlarni ko'rsatish",
+        "Commit qilish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 16,
+      "question": "git rm vazifasi?",
+      "options": [
+        "Push qilish",
+        "Faylni qo'shish",
+        "Commit qilish",
+        "Faylni o'chirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 17,
+      "question": "git mv vazifasi?",
+      "options": [
+        "O'chirish",
+        "Faylni ko'chirish/nomlash",
+        "Qo'shish",
+        "Commit qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 18,
+      "question": ".gitignore fayli vazifasi?",
+      "options": [
+        "Muhim fayllar",
+        "E'tibor bermaslik kerak bo'lgan fayllar",
+        "Commit fayllar",
+        "Push fayllar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 19,
+      "question": "main (yoki master) branch nima?",
+      "options": [
+        "Test branch",
+        "Yordamchi branch",
+        "Asosiy branch",
+        "Vaqtinchalik branch"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 20,
+      "question": "HEAD nima?",
+      "options": [
+        "Branch nomi",
+        "Hozirgi commit ko'rsatkichi",
+        "Fayl nomi",
+        "Remote nomi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 21,
+      "question": "Staging area nima?",
+      "options": [
+        "Local repository",
+        "Remote repository",
+        "Commit uchun tayyorlanayotgan joy",
+        "Working directory"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 22,
+      "question": "Working directory nima?",
+      "options": [
+        "Ishchi papka",
+        "Remote repository",
+        "Staging area",
+        "Commit tarix"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 23,
+      "question": "Repository nima?",
+      "options": [
+        "Dastur",
+        "Fayl",
+        "Papka",
+        "Loyiha saqlash joyi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 24,
+      "question": "Commit nima?",
+      "options": [
+        "Remote",
+        "Branch",
+        "Saqlangan o'zgarishlar snapshoti",
+        "Fayl"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 25,
+      "question": "git help buyrug'i vazifasi?",
+      "options": [
+        "Yordam ko'rsatish",
+        "Commit qilish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 26,
+      "question": "git show vazifasi?",
+      "options": [
+        "Remote ko'rsatish",
+        "Branch ko'rsatish",
+        "Commit ma'lumotlarini ko'rsatish",
+        "Faylni ko'rsatish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 27,
+      "question": "git tag vazifasi?",
+      "options": [
+        "Remote yaratish",
+        "Branch yaratish",
+        "Commit yaratish",
+        "Versiya belgilarini yaratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 28,
+      "question": "origin nima?",
+      "options": [
+        "Default remote repository nomi",
+        "Branch nomi",
+        "Fayl nomi",
+        "Papka nomi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 29,
+      "question": "git fetch vazifasi?",
+      "options": [
+        "Remote dan ma'lumot olish (merge qilmasdan)",
+        "Pull qilish",
+        "Push qilish",
+        "Commit qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 30,
+      "question": "Merge conflict nima?",
+      "options": [
+        "Commit xatosi",
+        "Branch nomi",
+        "Birlashtirish to'qnashuvi",
+        "Push xatosi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 31,
+      "question": "git stash vazifasi?",
+      "options": [
+        "Push qilish",
+        "Commit qilish",
+        "O'zgarishlarni vaqtincha saqlash",
+        "Pull qilish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 32,
+      "question": "git reset vazifasi?",
+      "options": [
+        "Commitlarni bekor qilish",
+        "Yaratish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 33,
+      "question": "git revert vazifasi?",
+      "options": [
+        "Commitni teskari qilish",
+        "O'chirish",
+        "Yaratish",
+        "Ko'chirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 34,
+      "question": "Fork nima?",
+      "options": [
+        "Commit",
+        "Branch",
+        "Repository nusxasi",
+        "Remote"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 35,
+      "question": "Pull request nima?",
+      "options": [
+        "O'zgarishlarni qo'shish so'rovi",
+        "Push so'rovi",
+        "Commit so'rovi",
+        "Branch so'rovi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 36,
+      "question": "git blame vazifasi?",
+      "options": [
+        "Commit qilish",
+        "Xato topish",
+        "Qaysi commitda o'zgargani",
+        "Push qilish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 37,
+      "question": "git clean vazifasi?",
+      "options": [
+        "Tracked bo'lmagan fayllarni o'chirish",
+        "Hamma fayllarni o'chirish",
+        "Commit qilish",
+        "Push qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 38,
+      "question": "README.md fayli vazifasi?",
+      "options": [
+        "Loyiha haqida ma'lumot",
+        "Kod fayli",
+        "Konfiguratsiya",
+        "Test fayli"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 39,
+      "question": "GitHub nima?",
+      "options": [
+        "Dasturlash tili",
+        "Git hosting platformasi",
+        "Matn muharriri",
+        "Ma'lumotlar bazasi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 40,
+      "question": "GitLab nima?",
+      "options": [
+        "Ma'lumotlar bazasi",
+        "Dasturlash tili",
+        "Matn muharriri",
+        "Git hosting platformasi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 41,
+      "question": "git add . vazifasi?",
+      "options": [
+        "Hamma o'zgarishlarni qo'shish",
+        "Bitta faylni qo'shish",
+        "Commit qilish",
+        "Push qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 42,
+      "question": "git commit -m vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Xabarsiz commit",
+        "Push qilish",
+        "Xabar bilan commit qilish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 43,
+      "question": "git push origin main vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Hamma branchlarni push",
+        "main branchni push qilish",
+        "Commit qilish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 44,
+      "question": "git pull origin main vazifasi?",
+      "options": [
+        "Push qilish",
+        "main branchni pull qilish",
+        "Commit qilish",
+        "Add qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 45,
+      "question": "git branch -d vazifasi?",
+      "options": [
+        "Ko'rsatish",
+        "Yaratish",
+        "Almashtirish",
+        "Branchni o'chirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 46,
+      "question": "git checkout -b vazifasi?",
+      "options": [
+        "Yangi branch yaratib o'tish",
+        "Faqat yaratish",
+        "Faqat o'tish",
+        "O'chirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 47,
+      "question": "git log --oneline vazifasi?",
+      "options": [
+        "Qisqacha tarix ko'rsatish",
+        "To'liq tarix",
+        "Faqat oxirgi commit",
+        "Hech narsa"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 48,
+      "question": "git diff --staged vazifasi?",
+      "options": [
+        "Working directorydagi farqlar",
+        "Staging areadagi farqlar",
+        "Hamma farqlar",
+        "Hech qanday farq"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 49,
+      "question": "Untracked files nima?",
+      "options": [
+        "Kuzatilayotgan fayllar",
+        "GIT tomonidan kuzatilmayotgan fayllar",
+        "Commit qilingan fayllar",
+        "Push qilingan fayllar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 50,
+      "question": "Tracked files nima?",
+      "options": [
+        "Kuzatilmayotgan fayllar",
+        "GIT tomonidan kuzatilayotgan fayllar",
+        "O'chirilgan fayllar",
+        "Yo'qolgan fayllar"
+      ],
+      "correct": 1
+    }
+  ],
+  "difficult": [
+    {
+      "id": 51,
+      "question": "git rebase va git merge farqi?",
+      "options": [
+        "rebase tarixni qayta yozadi, merge yo'q",
+        "Farqi yo'q",
+        "merge qayta yozadi, rebase yo'q",
+        "Ikkalasi bir xil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 52,
+      "question": "git cherry-pick vazifasi?",
+      "options": [
+        "Muayyan commitni ko'chirish",
+        "Hamma commitlarni",
+        "Branchni ko'chirish",
+        "Remotedan ko'chirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 53,
+      "question": "git bisect vazifasi?",
+      "options": [
+        "Binary search orqali xato topish",
+        "Oddiy qidirish",
+        "Commit qilish",
+        "Push qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 54,
+      "question": "git reflog vazifasi?",
+      "options": [
+        "Remote tarixini",
+        "Commit tarixini",
+        "Branch tarixini",
+        "HEAD o'zgarishlar tarixini ko'rsatish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 55,
+      "question": "git reset --soft, --mixed, --hard farqi?",
+      "options": [
+        "Farqi yo'q",
+        "Staging va working dir boshqarish",
+        "Faqat remote",
+        "Faqat local"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 56,
+      "question": "git rebase -i (interactive) vazifasi?",
+      "options": [
+        "Faqat o'chirish",
+        "Faqat ko'rish",
+        "Commitlarni tahrirlash",
+        "Faqat yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 57,
+      "question": "git submodule vazifasi?",
+      "options": [
+        "Branch qo'shish",
+        "Boshqa repositoryni qo'shish",
+        "Commit qo'shish",
+        "Remote qo'shish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 58,
+      "question": "git hooks nima?",
+      "options": [
+        "Branch",
+        "Git hodisalariga skriptlar",
+        "Commit",
+        "Remote"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 59,
+      "question": "pre-commit hook vazifasi?",
+      "options": [
+        "Commit oldidan bajariladi",
+        "Commit keyin",
+        "Push oldidan",
+        "Pull oldidan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 60,
+      "question": "post-commit hook vazifasi?",
+      "options": [
+        "Commit keyin bajariladi",
+        "Commit oldidan",
+        "Push oldidan",
+        "Pull oldidan"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 61,
+      "question": "git worktree vazifasi?",
+      "options": [
+        "Bir nechta working directory",
+        "Bitta directory",
+        "Remote directory",
+        "Virtual directory"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 62,
+      "question": "Detached HEAD state nima?",
+      "options": [
+        "Xato holat",
+        "Oddiy holat",
+        "Branch emas, commit ustida",
+        "Push holati"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 63,
+      "question": "Fast-forward merge nima?",
+      "options": [
+        "Tarix nusxalanadi",
+        "Tarix shoxlanadi",
+        "Tarix o'chiriladi",
+        "Tarix chiziqli qoladi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 64,
+      "question": "Three-way merge nima?",
+      "options": [
+        "Faqat ikkita branch",
+        "Ikkita branch va umumiy ajdod",
+        "Faqat umumiy ajdod",
+        "Faqat bitta branch"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 65,
+      "question": "git squash vazifasi?",
+      "options": [
+        "Commitlarni o'chirish",
+        "Commitlarni ajratish",
+        "Bir nechta commitni birlashtirish",
+        "Commitlarni nusxalash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 66,
+      "question": "git amend vazifasi?",
+      "options": [
+        "Yangi commit yaratish",
+        "Oxirgi commitni o'zgartirish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 67,
+      "question": "git filter-branch vazifasi?",
+      "options": [
+        "Tarixni nusxalash",
+        "Tarixni ko'rish",
+        "Tarixni o'chirish",
+        "Tarixni qayta yozish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 68,
+      "question": "git rerere nima?",
+      "options": [
+        "Rebase record",
+        "Remote repository",
+        "Reuse recorded resolution",
+        "Reset record"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 69,
+      "question": "Shallow clone nima?",
+      "options": [
+        "Remote tarix",
+        "To'liq tarix bilan",
+        "Tarixsiz",
+        "Qisman tarix bilan nusxa"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 70,
+      "question": "git archive vazifasi?",
+      "options": [
+        "Arxivni ko'rsatish",
+        "Arxivni ochish",
+        "Arxivni o'chirish",
+        "Repository arxivini yaratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 71,
+      "question": "git describe vazifasi?",
+      "options": [
+        "Remotega nom",
+        "Branchga nom",
+        "Commitga nom berish",
+        "Faylga nom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 72,
+      "question": "git notes vazifasi?",
+      "options": [
+        "Branchga izoh",
+        "Commitga izoh qo'shish",
+        "Remotega izoh",
+        "Faylga izoh"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 73,
+      "question": "Sparse checkout nima?",
+      "options": [
+        "Hamma fayllarni olish",
+        "Faqat kerakli fayllarni olish",
+        "Hech narsa olmaslik",
+        "Remote fayllarni olish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 74,
+      "question": "git bundle vazifasi?",
+      "options": [
+        "Ochish",
+        "Repository faylga arxivlash",
+        "O'chirish",
+        "Ko'rsatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 75,
+      "question": "git gc vazifasi?",
+      "options": [
+        "Generate code",
+        "Get commits",
+        "Garbage collection",
+        "Global config"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 76,
+      "question": "git fsck vazifasi?",
+      "options": [
+        "Repository yaxlitligini tekshirish",
+        "Fayllarni o'chirish",
+        "Commitlarni yaratish",
+        "Branchlarni birlashtirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 77,
+      "question": "Orphaned commit nima?",
+      "options": [
+        "Oddiy commit",
+        "Branchga tegishli bo'lmagan commit",
+        "Asosiy commit",
+        "Remote commit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 78,
+      "question": "git replace vazifasi?",
+      "options": [
+        "Faylni almashtirish",
+        "Branchni almashtirish",
+        "Remoteni almashtirish",
+        "Commitni almashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 79,
+      "question": "git maintenance vazifasi?",
+      "options": [
+        "Repository optimallashtirishni sozlash",
+        "Commit qilish",
+        "Push qilish",
+        "Pull qilish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 80,
+      "question": "Commit graph nima?",
+      "options": [
+        "Remote grafigi",
+        "Branch grafigi",
+        "Commitlar grafigi",
+        "Fayl grafigi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 81,
+      "question": "git blame -L vazifasi?",
+      "options": [
+        "Muayyan qatorlarni blame qilish",
+        "Hamma qatorlarni",
+        "Birinchi qatorni",
+        "Oxirgi qatorni"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 82,
+      "question": "git log --graph vazifasi?",
+      "options": [
+        "Oddiy ko'rinishda",
+        "Tarixni grafik ko'rinishda",
+        "Qisqa ko'rinishda",
+        "Batafsil ko'rinishda"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 83,
+      "question": "git log --since vazifasi?",
+      "options": [
+        "Ma'lum sanagacha",
+        "Ma'lum sanadan keyingi commitlar",
+        "Hamma commitlar",
+        "Bitta commit"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 84,
+      "question": "git shortlog vazifasi?",
+      "options": [
+        "Faqat oxirgi commit",
+        "To'liq tarix",
+        "Mualliflar bo'yicha qisqacha tarix",
+        "Hech narsa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 85,
+      "question": "git diff --word-diff vazifasi?",
+      "options": [
+        "So'z darajasida farq",
+        "Qator darajasida",
+        "Fayl darajasida",
+        "Commit darajasida"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 86,
+      "question": "Merge strategy nima?",
+      "options": [
+        "Branch strategiyasi",
+        "Birlashtirish strategiyasi",
+        "Commit strategiyasi",
+        "Push strategiyasi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 87,
+      "question": "Octopus merge nima?",
+      "options": [
+        "Faqat remote birlashtirish",
+        "Ikkitani birlashtirish",
+        "Hech narsani birlashtirmaslik",
+        "Bir nechta branchni birlashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 88,
+      "question": "git instaweb vazifasi?",
+      "options": [
+        "Pull qilish",
+        "Commit qilish",
+        "Push qilish",
+        "Veb interfeys ishga tushirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 89,
+      "question": "git credential vazifasi?",
+      "options": [
+        "Push qilish",
+        "Commit qilish",
+        "Autentifikatsiya ma'lumotlarini boshqarish",
+        "Pull qilish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 90,
+      "question": "git lfs nima?",
+      "options": [
+        "Local File System",
+        "Large File Storage",
+        "Long File String",
+        "Last File Saved"
+      ],
+      "correct": 1
+    }
+  ]
+}

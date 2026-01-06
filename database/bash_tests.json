@@ -1,0 +1,666 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "pwd buyrug‘i nima qiladi?",
+      "options": [
+        "Fayl nomini o‘zgartiradi",
+        "Joriy ishchi katalogni ko‘rsatadi",
+        "Yangi fayl yaratadi",
+        "Terminalni tozalaydi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "question": "ls buyrug‘i nima uchun ishlatiladi?",
+      "options": [
+        "Faylni o‘chiradi",
+        "Faylni nusxalaydi",
+        "Fayllar va papkalar ro‘yxatini chiqaradi",
+        "Fayl ichiga kiradi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 3,
+      "question": "cd buyrug‘i nimani bildiradi?",
+      "options": [
+        "Copy directory",
+        "Change directory",
+        "Create directory",
+        "Clear directory"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "question": "mkdir myfolder buyrug‘i nima qiladi?",
+      "options": [
+        "Fayl yaratadi",
+        "Papka yaratadi",
+        "Faylni o‘chiradi",
+        "Faylni ko‘rsatadi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "question": "rmdir myfolder buyrug‘i nima qiladi?",
+      "options": [
+        "Fayl yaratadi",
+        "Faylni o‘chiradi",
+        "Bo‘sh papkani o‘chiradi",
+        "Papkaga kiradi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 6,
+      "question": "rm file.txt buyrug‘i nima qiladi?",
+      "options": [
+        "Faylni o‘chiradi",
+        "Faylni nusxalaydi",
+        "Faylni o‘zgartiradi",
+        "Fayl nomini chiqaradi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 7,
+      "question": "touch index.html buyrug‘i nima qiladi?",
+      "options": [
+        "Papka yaratadi",
+        "Yangi fayl yaratadi",
+        "Faylni o‘chiradi",
+        "Faylni ko‘rsatadi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "question": "cat file.txt buyrug‘i nima uchun ishlatiladi?",
+      "options": [
+        "Fayl ichidagi matnni o‘qish uchun",
+        "Faylni o‘chirish uchun",
+        "Fayl yaratish uchun",
+        "Faylni ko‘chirish uchun"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 9,
+      "question": "cp file.txt newfile.txt buyrug‘i nima qiladi?",
+      "options": [
+        "Faylni o‘chiradi",
+        "Faylni nusxalaydi",
+        "Faylni ko‘rsatadi",
+        "Faylni tahrirlaydi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "question": "mv file.txt folder/ buyrug‘i nima qiladi?",
+      "options": [
+        "Faylni ko‘chirish",
+        "Faylni nusxalash",
+        "Faylni o‘chirish",
+        "Fayl yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 11,
+      "question": "clear buyrug‘i nima uchun ishlatiladi?",
+      "options": [
+        "Papkani o‘chirish",
+        "Faylni tozalash",
+        "Terminaldagi yozuvlarni tozalash",
+        "Yangi terminal ochish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "question": "echo \"Hello\" buyrug‘i nima qiladi?",
+      "options": [
+        "\"Hello\" so‘zini ekranga chiqaradi",
+        "\"Hello\" fayl yaratadi",
+        "\"Hello\" faylni o‘chiradi",
+        "Hech narsa chiqarmaydi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "question": "history buyrug‘i nima qiladi?",
+      "options": [
+        "Faylni o‘chiradi",
+        "Terminalni tozalaydi",
+        "Oldingi buyruqlar ro‘yxatini ko‘rsatadi",
+        "Papka yaratadi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 14,
+      "question": "cd .. buyrug‘i nima qiladi?",
+      "options": [
+        "Root papkaga o‘tadi",
+        "Bitta yuqori katalogga chiqadi",
+        "Asosiy katalogni o‘chiradi",
+        "Faylni ko‘rsatadi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "question": "ls -a buyrug‘i nimani bildiradi?",
+      "options": [
+        "Faqat yashirin fayllarni ko‘rsatadi",
+        "Yashirin va ko‘rinadigan barcha fayllarni ko‘rsatadi",
+        "Faqat papkalarni ko‘rsatadi",
+        "Faqat fayllarni ko‘rsatadi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 16,
+      "question": "cat > file.txt buyrug‘i nima uchun ishlatiladi?",
+      "options": [
+        "Faylni nusxalash uchun",
+        "Fayl ichiga matn yozish uchun",
+        "Faylni o‘chirish uchun",
+        "Faylni ko‘rsatish uchun"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 17,
+      "question": "rm -r folder buyrug‘i nima qiladi?",
+      "options": [
+        "Faqat fayllarni o‘chiradi",
+        "Papkani va ichidagini o‘chiradi",
+        "Faylni nusxalaydi",
+        "Faylni tahrirlaydi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 18,
+      "question": "man ls buyrug‘i nima uchun ishlatiladi?",
+      "options": [
+        "ls faylini tahrirlaydi",
+        "ls faylini o‘chiradi",
+        "ls faylini yaratadi",
+        "ls buyrug‘ining qo‘llanmasini ko‘rsatadi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 19,
+      "question": "whoami buyrug‘i nima qiladi?",
+      "options": [
+        "Foydalanuvchi parolini o‘zgartiradi",
+        "Foydalanuvchini o‘chiradi",
+        "Foydalanuvchi yaratadi",
+        "Tizimdagi foydalanuvchi nomini ko‘rsatadi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 20,
+      "question": "exit buyrug‘i nima qiladi?",
+      "options": [
+        "Papkadan chiqadi",
+        "Terminalni tozalaydi",
+        "Terminaldan chiqadi",
+        "Kompyuterni o‘chiradi"
+      ],
+      "correct": 2
+    }
+  ],
+  "difficult": [
+    {
+      "id": 51,
+      "question": "awk buyrug'i vazifasi?",
+      "options": [
+        "Faylni nusxalash",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Matn qayta ishlash tili"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 52,
+      "question": "sed buyrug'i vazifasi?",
+      "options": [
+        "Stream editor",
+        "Fayl muharriri",
+        "Matn ko'rsatish",
+        "Faylni o'chirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 53,
+      "question": "xargs buyrug'i vazifasi?",
+      "options": [
+        "Stdin dan argumentlar yaratish",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Faylni nusxalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 54,
+      "question": "tee buyrug'i vazifasi?",
+      "options": [
+        "Faqat faylga",
+        "Stdout ni faylga va ekranga",
+        "Faqat ekranga",
+        "Hech qayerga"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 55,
+      "question": "alias buyrug'i vazifasi?",
+      "options": [
+        "Buyruq taxallusini yaratish",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Faylni nusxalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 56,
+      "question": "source buyrug'i vazifasi?",
+      "options": [
+        "Faylni yaratish",
+        "Yangi shellda bajarish",
+        "Faylni o'chirish",
+        "Skriptni joriy shellda bajarish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 57,
+      "question": "export buyrug'i vazifasi?",
+      "options": [
+        "O'chirish",
+        "Import qilish",
+        "O'zgaruvchini eksport qilish",
+        "Yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 58,
+      "question": "env buyrug'i vazifasi?",
+      "options": [
+        "Vaqtni ko'rsatish",
+        "Fayllarni ko'rsatish",
+        "Papkalarni ko'rsatish",
+        "Muhit o'zgaruvchilarini ko'rsatish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 59,
+      "question": "$? o'zgaruvchi nima?",
+      "options": [
+        "PATH",
+        "PID",
+        "Oxirgi buyruq exit kodi",
+        "HOME"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 60,
+      "question": "$$ o'zgaruvchi nima?",
+      "options": [
+        "HOME",
+        "Oxirgi buyruq exit kodi",
+        "PATH",
+        "Joriy shell PID"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 61,
+      "question": "$! o'zgaruvchi nima?",
+      "options": [
+        "Joriy shell PID",
+        "Oxirgi background jarayon PID",
+        "Exit kod",
+        "PATH"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 62,
+      "question": "trap buyrug'i vazifasi?",
+      "options": [
+        "Signallarni ushlash",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Faylni nusxalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 63,
+      "question": "exec buyrug'i vazifasi?",
+      "options": [
+        "Faylni o'chirish",
+        "Yangi shellda bajarish",
+        "Buyruqni joriy shell o'rnida bajarish",
+        "Faylni yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 64,
+      "question": "nohup buyrug'i vazifasi?",
+      "options": [
+        "Faylni o'chirish",
+        "Hangup signalini e'tiborsiz qoldirish",
+        "Faylni yaratish",
+        "Faylni nusxalash"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 65,
+      "question": "screen buyrug'i vazifasi?",
+      "options": [
+        "Ekranni tozalash",
+        "Virtual terminal yaratish",
+        "Faylni ko'rsatish",
+        "Vaqtni ko'rsatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 66,
+      "question": "tmux buyrug'i vazifasi?",
+      "options": [
+        "Faylni o'chirish",
+        "Fayl muharriri",
+        "Matn ko'rsatish",
+        "Terminal multiplexer"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 67,
+      "question": "rsync buyrug'i vazifasi?",
+      "options": [
+        "Faylni yaratish",
+        "Faylni o'chirish",
+        "Sinxronizatsiya qilish",
+        "Faylni ko'rsatish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 68,
+      "question": "ln buyrug'i vazifasi?",
+      "options": [
+        "Faylni nusxalash",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Havola yaratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 69,
+      "question": "Hard link va Soft link farqi?",
+      "options": [
+        "Hard inode, Soft path",
+        "Farqi yo'q",
+        "Soft inode, Hard path",
+        "Ikkalasi bir xil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 70,
+      "question": "umask buyrug'i vazifasi?",
+      "options": [
+        "Faylni yaratish",
+        "Faylni o'chirish",
+        "Default ruxsatlarni belgilash",
+        "Faylni nusxalash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 71,
+      "question": "file buyrug'i vazifasi?",
+      "options": [
+        "Faylni nusxalash",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Fayl turini aniqlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 72,
+      "question": "stat buyrug'i vazifasi?",
+      "options": [
+        "Faylni o'chirish",
+        "Fayl ma'lumotlarini ko'rsatish",
+        "Faylni yaratish",
+        "Faylni nusxalash"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 73,
+      "question": "cron vazifasi?",
+      "options": [
+        "Faylni nusxalash",
+        "Faylni o'chirish",
+        "Faylni yaratish",
+        "Rejalashtirilgan vazifalar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 74,
+      "question": "crontab buyrug'i vazifasi?",
+      "options": [
+        "Faylni yaratish",
+        "Faylni o'chirish",
+        "Cron jadvalni boshqarish",
+        "Faylni nusxalash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 75,
+      "question": "at buyrug'i vazifasi?",
+      "options": [
+        "Bir martalik vazifa rejalashtirish",
+        "Takrorlanuvchi vazifa",
+        "Faylni o'chirish",
+        "Faylni yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 76,
+      "question": "jobs buyrug'i vazifasi?",
+      "options": [
+        "Papkalarni ko'rsatish",
+        "Fayllarni ko'rsatish",
+        "Background vazifalarni ko'rsatish",
+        "Vaqtni ko'rsatish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 77,
+      "question": "fg buyrug'i vazifasi?",
+      "options": [
+        "Background ga o'tkazish",
+        "Vazifani foreground ga o'tkazish",
+        "To'xtatish",
+        "O'chirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 78,
+      "question": "bg buyrug'i vazifasi?",
+      "options": [
+        "O'chirish",
+        "Foreground ga o'tkazish",
+        "To'xtatish",
+        "Vazifani background ga o'tkazish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 79,
+      "question": "disown buyrug'i vazifasi?",
+      "options": [
+        "Qo'shish",
+        "Vazifani shelldan ajratish",
+        "O'chirish",
+        "Yaratish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 80,
+      "question": "read buyrug'i vazifasi?",
+      "options": [
+        "Faylni o'qish",
+        "Kirishni o'qish",
+        "Papkani o'qish",
+        "Vaqtni o'qish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 81,
+      "question": "printf buyrug'i vazifasi?",
+      "options": [
+        "Faylga yozish",
+        "Oddiy chiqarish",
+        "Formatli chiqarish",
+        "O'chirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 82,
+      "question": "test buyrug'i vazifasi?",
+      "options": [
+        "Shartlarni baholash",
+        "Faylni tekshirish",
+        "Papkani tekshirish",
+        "Vaqtni tekshirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 83,
+      "question": "[[ ]] va [ ] farqi?",
+      "options": [
+        "Farqi yo'q",
+        "[[ ]] kengaytirilgan",
+        "[ ] kengaytirilgan",
+        "Ikkalasi bir xil"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 84,
+      "question": "case statement vazifasi?",
+      "options": [
+        "Funksiya",
+        "Loop",
+        "Ko'p shartli tanlov",
+        "O'zgaruvchi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 85,
+      "question": "select statement vazifasi?",
+      "options": [
+        "O'zgaruvchi",
+        "Loop",
+        "Funksiya",
+        "Menyu yaratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 86,
+      "question": "function e'lon qilish sintaksisi?",
+      "options": [
+        "Faqat name() {}",
+        "Faqat function name()",
+        "function name() {} yoki name() {}",
+        "Ikkalasi ham noto'g'ri"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 87,
+      "question": "local buyrug'i vazifasi?",
+      "options": [
+        "Global o'zgaruvchi",
+        "Lokal o'zgaruvchi yaratish",
+        "Export qilish",
+        "O'chirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 88,
+      "question": "shift buyrug'i vazifasi?",
+      "options": [
+        "Pozitsion parametrlarni siljitish",
+        "Faylni ko'chirish",
+        "Papkani ko'chirish",
+        "Vaqtni o'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 89,
+      "question": "getopts buyrug'i vazifasi?",
+      "options": [
+        "Faylni yaratish",
+        "Faylni o'chirish",
+        "Optsiyalarni tahlil qilish",
+        "Faylni nusxalash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 90,
+      "question": "basename buyrug'i vazifasi?",
+      "options": [
+        "To'liq yo'lni olish",
+        "Yo'ldan papkani olish",
+        "Yo'ldan fayl nomini olish",
+        "Hech narsani olmaslik"
+      ],
+      "correct": 2
+    }
+  ]
+}

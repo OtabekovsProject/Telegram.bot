@@ -1,0 +1,996 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "CSS nima uchun ishlatiladi?",
+      "options": [
+        "Veb-sahifani dizayn qilish",
+        "Dasturlash uchun",
+        "Ma'lumotlar bazasi",
+        "Serverlarni boshqarish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 2,
+      "question": "CSS qanday qo'shiladi?",
+      "options": [
+        "Faqat <style>",
+        "Faqat <link>",
+        "<link>, <style>, inline",
+        "Faqat inline"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 3,
+      "question": "Rangni o'zgartirish uchun qaysi xususiyat?",
+      "options": [
+        "background",
+        "color",
+        "font",
+        "size"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "question": "Fon rangini o'zgartirish uchun?",
+      "options": [
+        "font-color",
+        "color",
+        "background-color",
+        "text-color"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 5,
+      "question": "Matn hajmini o'zgartirish uchun?",
+      "options": [
+        "font",
+        "text-size",
+        "size",
+        "font-size"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 6,
+      "question": "Matnni qalin qilish uchun?",
+      "options": [
+        "font-weight: bold",
+        "text-weight: bold",
+        "font: bold",
+        "weight: bold"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 7,
+      "question": "Matnni markazlashtirish uchun?",
+      "options": [
+        "center: text",
+        "align: center",
+        "text: center",
+        "text-align: center"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 8,
+      "question": "margin nima uchun ishlatiladi?",
+      "options": [
+        "Rang",
+        "Ichki bo'shliq",
+        "Chegara",
+        "Tashqi bo'shliq"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 9,
+      "question": "padding nima uchun ishlatiladi?",
+      "options": [
+        "Ichki bo'shliq",
+        "Tashqi bo'shliq",
+        "Chegara",
+        "Rang"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 10,
+      "question": "border nima yaratadi?",
+      "options": [
+        "Rang",
+        "Bo'shliq",
+        "Chegara",
+        "Shrift"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 11,
+      "question": "width xususiyati vazifasi?",
+      "options": [
+        "Balandlikni belgilash",
+        "Kenglikni belgilash",
+        "Rangni belgilash",
+        "Shriftni belgilash"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "question": "height xususiyati vazifasi?",
+      "options": [
+        "Balandlikni belgilash",
+        "Kenglikni belgilash",
+        "Rangni belgilash",
+        "Shriftni belgilash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "question": "display: none nima qiladi?",
+      "options": [
+        "Elementni o'zgartiradi",
+        "Elementni ko'rsatadi",
+        "Elementni o'chiradi",
+        "Elementni yashiradi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 14,
+      "question": "display: block nima qiladi?",
+      "options": [
+        "Bloк element qiladi",
+        "Inline element qiladi",
+        "Yashiradi",
+        "O'chiradi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 15,
+      "question": "display: inline nima qiladi?",
+      "options": [
+        "O'chiradi",
+        "Block element qiladi",
+        "Yashiradi",
+        "Inline element qiladi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 16,
+      "question": "position: relative nima?",
+      "options": [
+        "Nisbiy joylashuv",
+        "Absolyut joylashuv",
+        "Qattiq joylashuv",
+        "Statik joylashuv"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 17,
+      "question": "position: absolute nima?",
+      "options": [
+        "Qattiq joylashuv",
+        "Nisbiy joylashuv",
+        "Absolyut joylashuv",
+        "Statik joylashuv"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 18,
+      "question": "position: fixed nima?",
+      "options": [
+        "Statik joylashuv",
+        "Nisbiy joylashuv",
+        "Absolyut joylashuv",
+        "Qattiq joylashuv"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 19,
+      "question": "z-index nima uchun?",
+      "options": [
+        "Elementlar tartibini belgilash",
+        "Rang berish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 20,
+      "question": "float xususiyati vazifasi?",
+      "options": [
+        "O'chirish",
+        "Yashirish",
+        "Elementni suzish",
+        "Ko'rsatish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 21,
+      "question": "clear xususiyati vazifasi?",
+      "options": [
+        "O'chirish",
+        "Yashirish",
+        "Float ta'sirini bekor qilish",
+        "Ko'rsatish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 22,
+      "question": "overflow: hidden nima qiladi?",
+      "options": [
+        "Ko'rsatadi",
+        "Oshib ketgan kontentni yashiradi",
+        "O'chiradi",
+        "Nusxalaydi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 23,
+      "question": "opacity xususiyati vazifasi?",
+      "options": [
+        "Rangni belgilash",
+        "Shaffoflikni belgilash",
+        "Hajmni belgilash",
+        "Shriftni belgilash"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 24,
+      "question": "visibility: hidden nima qiladi?",
+      "options": [
+        "Ko'rsatadi",
+        "Yashiradi (joy saqlanadi)",
+        "Butunlay o'chiradi",
+        "Nusxalaydi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 25,
+      "question": "cursor xususiyati vazifasi?",
+      "options": [
+        "Rang berish",
+        "Kursor ko'rinishini belgilash",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 26,
+      "question": "text-decoration nima uchun?",
+      "options": [
+        "Hajm belgilash",
+        "Rang belgilash",
+        "Matn bezagini belgilash",
+        "Shrift belgilash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 27,
+      "question": "text-transform xususiyati vazifasi?",
+      "options": [
+        "Rang o'zgartirish",
+        "Matn shaklini o'zgartirish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 28,
+      "question": "line-height vazifasi?",
+      "options": [
+        "Matn rangi",
+        "Matn hajmi",
+        "Qator balandligi",
+        "Matn turi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 29,
+      "question": "letter-spacing vazifasi?",
+      "options": [
+        "Bo'laklar oralig'i",
+        "So'zlar oralig'i",
+        "Qatorlar oralig'i",
+        "Harflar oralig'i"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 30,
+      "question": "word-spacing vazifasi?",
+      "options": [
+        "Qatorlar oralig'i",
+        "Harflar oralig'i",
+        "So'zlar oralig'i",
+        "Bo'laklar oralig'i"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 31,
+      "question": "font-family vazifasi?",
+      "options": [
+        "Shrift og'irligini",
+        "Shrift hajmini",
+        "Shrift rangini",
+        "Shrift turini belgilash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 32,
+      "question": "font-style: italic nima qiladi?",
+      "options": [
+        "Qalin matn",
+        "Qiyshiq matn",
+        "Oddiy matn",
+        "Tagiga chizilgan"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 33,
+      "question": "list-style-type vazifasi?",
+      "options": [
+        "Ro'yxat belgisini belgilash",
+        "Rang belgilash",
+        "Hajm belgilash",
+        "Shrift belgilash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 34,
+      "question": "background-image vazifasi?",
+      "options": [
+        "Fon rasmini belgilash",
+        "Fon rangini",
+        "Fon hajmini",
+        "Fon joylashuvini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 35,
+      "question": "background-repeat vazifasi?",
+      "options": [
+        "Fon hajmini",
+        "Fon rangini",
+        "Fon takrorlanishini belgilash",
+        "Fon joylashuvini"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 36,
+      "question": "background-position vazifasi?",
+      "options": [
+        "Fon joylashuvini belgilash",
+        "Fon rangini",
+        "Fon hajmini",
+        "Fon takrorlanishini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 37,
+      "question": "background-size vazifasi?",
+      "options": [
+        "Fon hajmini belgilash",
+        "Fon rangini",
+        "Fon joylashuvini",
+        "Fon takrorlanishini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 38,
+      "question": "border-radius nima yaratadi?",
+      "options": [
+        "Rang",
+        "To'rtburchak burchaklar",
+        "Yumaloq burchaklar",
+        "Bo'shliq"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 39,
+      "question": "box-shadow vazifasi?",
+      "options": [
+        "Bo'shliq qo'shish",
+        "Rang qo'shish",
+        "Soya qo'shish",
+        "Chegara qo'shish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 40,
+      "question": "text-shadow vazifasi?",
+      "options": [
+        "Matn soyasini qo'shish",
+        "Matn rangini",
+        "Matn hajmini",
+        "Matn turini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 41,
+      "question": "transition vazifasi?",
+      "options": [
+        "Animatsiya",
+        "O'tish effekti",
+        "Rang",
+        "Hajm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 42,
+      "question": "transform vazifasi?",
+      "options": [
+        "Elementni o'zgartirish",
+        "Rang o'zgartirish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 43,
+      "question": "animation vazifasi?",
+      "options": [
+        "Rang berish",
+        "Animatsiya yaratish",
+        "Hajm berish",
+        "Shrift berish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 44,
+      "question": "@media qoidasi nima uchun?",
+      "options": [
+        "Shrift",
+        "Animatsiya",
+        "Rang",
+        "Responsive dizayn"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 45,
+      "question": "!important nima qiladi?",
+      "options": [
+        "Stilni nusxalaydi",
+        "Stilni o'chiradi",
+        "Stilni yashiradi",
+        "Stilga ustuvorlik beradi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 46,
+      "question": "CSS selektorlari nimalar?",
+      "options": [
+        "Faqat class",
+        "Faqat element",
+        "Element, class, id",
+        "Faqat id"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 47,
+      "question": "Class selector qanday yoziladi?",
+      "options": [
+        "classname",
+        "#classname",
+        ".classname",
+        "*classname"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 48,
+      "question": "ID selector qanday yoziladi?",
+      "options": [
+        ".idname",
+        "#idname",
+        "idname",
+        "*idname"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 49,
+      "question": "Universal selector qanday yoziladi?",
+      "options": [
+        "#",
+        "*",
+        ".",
+        "@"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 50,
+      "question": "Pseudo-class qanday yoziladi?",
+      "options": [
+        ".hover",
+        "#hover",
+        ":hover",
+        "@hover"
+      ],
+      "correct": 2
+    }
+  ],
+  "difficult": [
+    {
+      "id": 51,
+      "question": "CSS Grid va Flexbox o'rtasidagi asosiy farq nima?",
+      "options": [
+        "Grid 2D, Flexbox 1D",
+        "Farqi yo'q",
+        "Grid 1D, Flexbox 2D",
+        "Ikkalasi ham 3D"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 52,
+      "question": "CSS custom properties (CSS variables) qanday e'lon qilinadi?",
+      "options": [
+        "#variable-name",
+        "$variable-name",
+        "@variable-name",
+        "--variable-name"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 53,
+      "question": "calc() funksiyasi vazifasi nima?",
+      "options": [
+        "Animatsiya",
+        "Rang berish",
+        "Hisoblashlar bajarish",
+        "O'tish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 54,
+      "question": "clamp() funksiyasi vazifasi?",
+      "options": [
+        "Faqat min",
+        "Min, ideal, max qiymatlar",
+        "Faqat max",
+        "Faqat ideal"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 55,
+      "question": "CSS Grid gap va grid-gap o'rtasidagi farq?",
+      "options": [
+        "Farqi yo'q",
+        "gap yangi, grid-gap eski",
+        "gap eski, grid-gap yangi",
+        "Ikkalasi har xil"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 56,
+      "question": "object-fit xususiyati vazifasi?",
+      "options": [
+        "Hajm berish",
+        "Rang berish",
+        "Rasm moslashuvini belgilash",
+        "Joylashuv berish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 57,
+      "question": "aspect-ratio xususiyati vazifasi?",
+      "options": [
+        "Rang berish",
+        "Nisbatni belgilash",
+        "Hajm berish",
+        "Shrift berish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 58,
+      "question": "filter xususiyati vazifasi?",
+      "options": [
+        "Joylashuv o'zgartirish",
+        "Rang o'zgartirish",
+        "Hajm o'zgartirish",
+        "Vizual effektlar qo'shish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 59,
+      "question": "backdrop-filter vazifasi?",
+      "options": [
+        "Matn filtri",
+        "Fon filtri",
+        "Chegara filtri",
+        "Bo'shliq filtri"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 60,
+      "question": "clip-path vazifasi?",
+      "options": [
+        "Elementni o'chirish",
+        "Elementni qirqish",
+        "Elementni yashirish",
+        "Elementni ko'rsatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 61,
+      "question": "CSS Specificity nima?",
+      "options": [
+        "Hajm",
+        "Rang",
+        "Selektor ustuvorligi",
+        "Shrift"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 62,
+      "question": "BEM metodologiyasi nima?",
+      "options": [
+        "Block-Element-Modifier",
+        "Button-Element-Menu",
+        "Box-Element-Margin",
+        "Border-Element-Model"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 63,
+      "question": "CSS-in-JS nima?",
+      "options": [
+        "JavaScript da CSS yozish",
+        "CSS da JS yozish",
+        "HTML da CSS yozish",
+        "JSON da CSS yozish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 64,
+      "question": "CSS Modules nima?",
+      "options": [
+        "Lokal scope CSS",
+        "Global CSS",
+        "Inline CSS",
+        "External CSS"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 65,
+      "question": ":nth-child() pseudo-class vazifasi?",
+      "options": [
+        "N-chi bolani tanlash",
+        "Birinchi bolani",
+        "Oxirgi bolani",
+        "Hamma bolalarni"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 66,
+      "question": "::before va ::after pseudo-elementlar vazifasi?",
+      "options": [
+        "Virtual kontent qo'shish",
+        "Rang qo'shish",
+        "Hajm qo'shish",
+        "Shrift qo'shish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 67,
+      "question": "CSS containment (contain xususiyati) vazifasi?",
+      "options": [
+        "Hajm berish",
+        "Rang berish",
+        "Render optimallashtirish",
+        "Shrift berish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 68,
+      "question": "will-change xususiyati vazifasi?",
+      "options": [
+        "Brauzerga o'zgarishlarni bildirish",
+        "Rang o'zgartirish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 69,
+      "question": "CSS counters vazifasi?",
+      "options": [
+        "Shrift berish",
+        "Rang berish",
+        "Hajm berish",
+        "Avtomatik raqamlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 70,
+      "question": "CSS shapes vazifasi?",
+      "options": [
+        "Geometrik shakllar yaratish",
+        "Rang yaratish",
+        "Hajm yaratish",
+        "Shrift yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 71,
+      "question": "mix-blend-mode vazifasi?",
+      "options": [
+        "Shrift rejimlari",
+        "Rang rejimlari",
+        "Hajm rejimlari",
+        "Aralashish rejimlari"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 72,
+      "question": "isolation xususiyati vazifasi?",
+      "options": [
+        "Hajm yaratish",
+        "Rang yaratish",
+        "Yangi stacking context yaratish",
+        "Shrift yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 73,
+      "question": "scroll-behavior vazifasi?",
+      "options": [
+        "Rang animatsiyasi",
+        "Scroll animatsiyasi",
+        "Hajm animatsiyasi",
+        "Shrift animatsiyasi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 74,
+      "question": "scroll-snap-type vazifasi?",
+      "options": [
+        "Shrift nuqtalari",
+        "Rang nuqtalari",
+        "Hajm nuqtalari",
+        "Scroll snap nuqtalari"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 75,
+      "question": "overscroll-behavior vazifasi?",
+      "options": [
+        "Hajm boshqarish",
+        "Rang boshqarish",
+        "Overscroll harakatini boshqarish",
+        "Shrift boshqarish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 76,
+      "question": "CSS Houdini nima?",
+      "options": [
+        "CSS rendering API",
+        "Rang API",
+        "Hajm API",
+        "Shrift API"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 77,
+      "question": "@supports qoidasi vazifasi?",
+      "options": [
+        "Rang detection",
+        "Feature detection",
+        "Hajm detection",
+        "Shrift detection"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 78,
+      "question": "@property qoidasi vazifasi?",
+      "options": [
+        "Shrift e'lon qilish",
+        "Rang e'lon qilish",
+        "Hajm e'lon qilish",
+        "Custom property e'lon qilish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 79,
+      "question": "CSS cascade layers (@layer) vazifasi?",
+      "options": [
+        "Cascade tartibini boshqarish",
+        "Rang tartibini",
+        "Hajm tartibini",
+        "Shrift tartibini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 80,
+      "question": "CSS containment types (size, layout, style, paint)?",
+      "options": [
+        "Har xil optimallashtirish",
+        "Faqat rang",
+        "Faqat hajm",
+        "Faqat shrift"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 81,
+      "question": "CSS logical properties vazifasi?",
+      "options": [
+        "Shrift xususiyatlar",
+        "Rang xususiyatlar",
+        "Hajm xususiyatlar",
+        "Yo'nalishga bog'liq xususiyatlar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 82,
+      "question": "inset xususiyati vazifasi?",
+      "options": [
+        "Faqat top",
+        "top, right, bottom, left qisqartmasi",
+        "Faqat right",
+        "Faqat bottom"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 83,
+      "question": "gap xususiyati Flexbox da vazifasi?",
+      "options": [
+        "Hajm",
+        "Rang",
+        "Elementlar oralig'i",
+        "Shrift"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 84,
+      "question": "CSS Grid auto-fit va auto-fill farqi?",
+      "options": [
+        "auto-fit bo'sh joyni to'ldiradi",
+        "Farqi yo'q",
+        "auto-fill bo'sh joyni to'ldiradi",
+        "Ikkalasi ham bir xil"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 85,
+      "question": "minmax() funksiyasi vazifasi?",
+      "options": [
+        "Min va max o'lcham",
+        "Faqat min",
+        "Faqat max",
+        "O'rtacha"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 86,
+      "question": "repeat() funksiyasi vazifasi?",
+      "options": [
+        "Shrift takrorlash",
+        "Rang takrorlash",
+        "Hajm takrorlash",
+        "Patternni takrorlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 87,
+      "question": "CSS subgrid vazifasi?",
+      "options": [
+        "Nested grid",
+        "Rang grid",
+        "Hajm grid",
+        "Shrift grid"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 88,
+      "question": "content-visibility vazifasi?",
+      "options": [
+        "Shrift optimallashtirish",
+        "Rang optimallashtirish",
+        "Hajm optimallashtirish",
+        "Render optimallashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 89,
+      "question": "CSS color-scheme vazifasi?",
+      "options": [
+        "Hajm sxemasini",
+        "Rang sxemasini belgilash",
+        "Shrift sxemasini",
+        "Joylashuv sxemasini"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 90,
+      "question": "prefers-color-scheme media query vazifasi?",
+      "options": [
+        "Hajm aniqlash",
+        "Rang aniqlash",
+        "Dark/light mode aniqlash",
+        "Shrift aniqlash"
+      ],
+      "correct": 2
+    }
+  ]
+}

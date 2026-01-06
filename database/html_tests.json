@@ -1,0 +1,1007 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "HTML nima uchun ishlatiladi?",
+      "options": [
+        "Dasturlash",
+        "Ma'lumotlar bazasi",
+        "Veb-sahifalar yaratish",
+        "Grafikalar yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 2,
+      "question": "<p> tegi nima uchun ishlatiladi?",
+      "options": [
+        "Jadval yaratish",
+        "Rasm qo'shish",
+        "Havola yaratish",
+        "Paragraf yaratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 3,
+      "question": "<br> tegi nima qiladi?",
+      "options": [
+        "Yangi qatorga o'tish",
+        "Qalin matn",
+        "Sarlavha",
+        "Havola"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 4,
+      "question": "<h1> dan <h6> gacha teglar nima uchun?",
+      "options": [
+        "Sarlavhalar",
+        "Ro'yxatlar",
+        "Jadvallar",
+        "Formalar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "question": "<a> tegi nima yaratadi?",
+      "options": [
+        "Video",
+        "Matn",
+        "Rasm",
+        "Havola (link)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 6,
+      "question": "<img> tegida rasm manbasini ko'rsatish uchun qaysi atribut?",
+      "options": [
+        "image",
+        "href",
+        "link",
+        "src"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 7,
+      "question": "<ul> tegi nima yaratadi?",
+      "options": [
+        "Tartibsiz ro'yxat",
+        "Tartibli ro'yxat",
+        "Jadval",
+        "Forma"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 8,
+      "question": "<ol> tegi nima yaratadi?",
+      "options": [
+        "Paragraf",
+        "Tartibsiz ro'yxat",
+        "Sarlavha",
+        "Tartibli ro'yxat"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 9,
+      "question": "<table> tegi vazifasi nima?",
+      "options": [
+        "Jadval yaratish",
+        "Matn yozish",
+        "Rasm qo'shish",
+        "Havola yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 10,
+      "question": "HTML hujjatining asosiy qismlari?",
+      "options": [
+        "<h1>, <h2>, <h3>",
+        "<div>, <span>, <p>",
+        "<html>, <head>, <body>",
+        "<ul>, <ol>, <li>"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 11,
+      "question": "<head> bo'limida nima bo'ladi?",
+      "options": [
+        "Rasmlar",
+        "Asosiy kontent",
+        "Meta ma'lumotlar",
+        "Jadvallar"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "question": "<title> tegi nima uchun?",
+      "options": [
+        "Sahifada sarlavha",
+        "Brauzer nomini ko'rsatish",
+        "Matn yozish",
+        "Rasm qo'shish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "question": "<strong> tegi matnni qanday qiladi?",
+      "options": [
+        "Qiyshiq (italic)",
+        "Qalin (bold)",
+        "Tagiga chizilgan",
+        "Oddiy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "question": "<em> tegi matnni qanday qiladi?",
+      "options": [
+        "Qalin (bold)",
+        "Qiyshiq (italic)",
+        "Tagiga chizilgan",
+        "Oddiy"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "question": "<input> tegi qayerda ishlatiladi?",
+      "options": [
+        "Formalarda",
+        "Matn ko'rsatish",
+        "Rasm qo'shish",
+        "Havola yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 16,
+      "question": "<button> tegi nima yaratadi?",
+      "options": [
+        "Tugma",
+        "Havola",
+        "Rasm",
+        "Matn"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 17,
+      "question": "<div> tegi nima uchun?",
+      "options": [
+        "Rasm qo'shish",
+        "Matn yozish",
+        "Kontent guruhlash",
+        "Havola yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 18,
+      "question": "<span> tegi vazifasi?",
+      "options": [
+        "Blok yaratish",
+        "Inline elementlar guruhlash",
+        "Jadval yaratish",
+        "Forma yaratish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 19,
+      "question": "HTML5 da qaysi yangi teglar paydo bo'lgan?",
+      "options": [
+        "<html>, <head>, <body>",
+        "<b>, <i>, <u>",
+        "<header>, <footer>, <nav>",
+        "<p>, <div>, <span>"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 20,
+      "question": "<form> tegi vazifasi?",
+      "options": [
+        "Jadval yaratish",
+        "Matn yozish",
+        "Rasm qo'shish",
+        "Ma'lumot yuborish formasi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 21,
+      "question": "HTML atribut nima?",
+      "options": [
+        "JavaScript funksiyasi",
+        "Yangi teg",
+        "CSS kod",
+        "Tegga qo'shimcha ma'lumot"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 22,
+      "question": "id atributi nima uchun?",
+      "options": [
+        "Noyob identifikator",
+        "Guruhlash",
+        "Rang o'zgartirish",
+        "Havola yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 23,
+      "question": "class atributi nima uchun?",
+      "options": [
+        "Rasm qo'shish",
+        "Noyob identifikator",
+        "Bir nechta elementni guruhlash",
+        "Havola yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 24,
+      "question": "<hr> tegi nima yaratadi?",
+      "options": [
+        "Gorizontal chiziq",
+        "Vertikal chiziq",
+        "Paragraf",
+        "Sarlavha"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 25,
+      "question": "HTML izohlar qanday yoziladi?",
+      "options": [
+        "// izoh",
+        "<!-- izoh -->",
+        "/* izoh */",
+        "# izoh"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 26,
+      "question": "<video> tegi vazifasi?",
+      "options": [
+        "Rasm qo'shish",
+        "Audio qo'shish",
+        "Video qo'shish",
+        "Matn yozish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 27,
+      "question": "<audio> tegi nima uchun?",
+      "options": [
+        "Rasm qo'shish",
+        "Video qo'shish",
+        "Audio qo'shish",
+        "Matn yozish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 28,
+      "question": "<iframe> tegi vazifasi?",
+      "options": [
+        "Rasm qo'shish",
+        "Boshqa sahifani joylashtirish",
+        "Matn yozish",
+        "Havola yaratish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 29,
+      "question": "href atributi qaysi tegda?",
+      "options": [
+        "<div>",
+        "<img>",
+        "<p>",
+        "<a>"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 30,
+      "question": "alt atributi nima uchun?",
+      "options": [
+        "Rasm yuklanmasa matn",
+        "Havola yaratish",
+        "Rangni o'zgartirish",
+        "Audio qo'shish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 31,
+      "question": "<select> tegi nima yaratadi?",
+      "options": [
+        "Tanlov ro'yxati",
+        "Matn maydoni",
+        "Tugma",
+        "Jadval"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 32,
+      "question": "<textarea> tegi vazifasi?",
+      "options": [
+        "Bir qatorli matn",
+        "Ko'p qatorli matn kiritish",
+        "Rasm qo'shish",
+        "Havola yaratish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 33,
+      "question": "<label> tegi nima uchun?",
+      "options": [
+        "Input maydoniga nom",
+        "Matn yozish",
+        "Rasm qo'shish",
+        "Tugma yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 34,
+      "question": "placeholder atributi vazifasi?",
+      "options": [
+        "Rang o'zgartirish",
+        "Qiymat berish",
+        "Yordam matni ko'rsatish",
+        "Hajm o'zgartirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 35,
+      "question": "required atributi nima qiladi?",
+      "options": [
+        "Maydonni yashiradi",
+        "Maydonni majburiy qiladi",
+        "Maydonni o'chiradi",
+        "Rang beradi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 36,
+      "question": "<nav> tegi vazifasi?",
+      "options": [
+        "Navigatsiya menyusi",
+        "Sarlavha",
+        "Footer",
+        "Aside"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 37,
+      "question": "<header> tegi nima uchun?",
+      "options": [
+        "Asosiy kontent",
+        "Sahifa oxiri",
+        "Yon panel",
+        "Sahifa yoki bo'lim boshi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 38,
+      "question": "<footer> tegi vazifasi?",
+      "options": [
+        "Sahifa yoki bo'lim oxiri",
+        "Sahifa boshi",
+        "Navigatsiya",
+        "Asosiy kontent"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 39,
+      "question": "<main> tegi nima uchun?",
+      "options": [
+        "Sahifa oxiri",
+        "Sahifa boshi",
+        "Asosiy kontent",
+        "Yon panel"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 40,
+      "question": "<article> tegi vazifasi?",
+      "options": [
+        "Havola",
+        "Mustaqil kontent",
+        "Rasm",
+        "Jadval"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 41,
+      "question": "<section> tegi nima uchun?",
+      "options": [
+        "Matn yozish",
+        "Havola yaratish",
+        "Rasm qo'shish",
+        "Bo'limlarni ajratish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 42,
+      "question": "<aside> tegi vazifasi?",
+      "options": [
+        "Footer",
+        "Asosiy kontent",
+        "Sarlavha",
+        "Yon panel kontenti"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 43,
+      "question": "target='_blank' nima qiladi?",
+      "options": [
+        "Havolani yashiradi",
+        "Havolani o'chiradi",
+        "Rangini o'zgartiradi",
+        "Yangi tabda ochadi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 44,
+      "question": "<meta charset='UTF-8'> vazifasi?",
+      "options": [
+        "Kodlashni belgilash",
+        "Rang belgilash",
+        "Shrift belgilash",
+        "Hajm belgilash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 45,
+      "question": "<!DOCTYPE html> nima?",
+      "options": [
+        "HTML versiyasini bildiradi",
+        "CSS faylni ulaydi",
+        "JavaScript ulaydi",
+        "Rasm yuklaydi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 46,
+      "question": "<link> tegi vazifasi?",
+      "options": [
+        "Matn yozish",
+        "Tashqi fayllarni ulash",
+        "Rasm qo'shish",
+        "Video qo'shish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 47,
+      "question": "<script> tegi nima uchun?",
+      "options": [
+        "JavaScript kodni qo'shish",
+        "CSS kodni qo'shish",
+        "HTML kodni qo'shish",
+        "Rasm qo'shish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 48,
+      "question": "<style> tegi vazifasi?",
+      "options": [
+        "Rasm qo'shish",
+        "JavaScript qo'shish",
+        "HTML qo'shish",
+        "CSS kodni qo'shish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 49,
+      "question": "disabled atributi nima qiladi?",
+      "options": [
+        "O'chiradi",
+        "Yashiradi",
+        "Ko'rsatadi",
+        "Elementni o'chiradi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 50,
+      "question": "<li> tegi qayerda ishlatiladi?",
+      "options": [
+        "Ro'yxatlarda",
+        "Jadvallarda",
+        "Formalarda",
+        "Sarlavhalarda"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 51,
+      "question": "[\n  {\n    \"id\": 1,\n    \"question\": \"HTML nima uchun ishlatiladi?\",\n    \"options\": [\n      \"Veb-sahifalar yaratish\",\n      \"Ma'lumotlar bazasi\",\n      \"Dasturlash\",\n      \"Grafikalar yaratish\"\n    ],\n    \"correct\": 0\n  },\n  {\n    \"id\": 2,\n    \"question\": \"HTMLda sarlavha (title) qanday teg bilan yoziladi?\",\n    \"options\": [\n      \"<body>\",\n      \"<h1>\",\n      \"<title>\",\n      \"<head>\"\n    ],\n    \"correct\": 2\n  },\n  {\n    \"id\": 3,\n    \"question\": \"HTML hujjatining asosiy konteyner tegi bu —\",\n    \"options\": [\n      \"<html>\",\n      \"<div>\",\n      \"<head>\",\n      \"<body>\"\n    ],\n    \"correct\": 0\n  },\n  {\n    \"id\": 4,\n    \"question\": \"Qaysi teg yordamida paragraf yoziladi?\",\n    \"options\": [\n      \"<p>\",\n      \"<br>\",\n      \"<div>\",\n      \"<h1>\"\n    ],\n    \"correct\": 0\n  },\n  {\n    \"id\": 5,\n    \"question\": \"Qaysi atribut havola (link) manzilini belgilaydi?\",\n    \"options\": [\n      \"src\",\n      \"href\",\n      \"alt\",\n      \"link\"\n    ],\n    \"correct\": 1\n  }\n]",
+      "options": [
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "correct": 0
+    }
+  ],
+  "difficult": [
+    {
+      "id": 51,
+      "question": "HTML5 da localStorage va sessionStorage o'rtasidagi farq nima?",
+      "options": [
+        "Ikkalasi ham vaqtinchalik",
+        "Farqi yo'q",
+        "Ikkalasi ham doimiy",
+        "localStorage doimiy, sessionStorage vaqtinchalik"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 52,
+      "question": "data-* atributlari nima uchun ishlatiladi?",
+      "options": [
+        "Maxsus ma'lumotlarni saqlash",
+        "CSS stillar qo'shish",
+        "JavaScript yozish",
+        "Rasm yuklash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 53,
+      "question": "contenteditable atributi vazifasi?",
+      "options": [
+        "Kontentni nusxalash",
+        "Kontentni o'chirish",
+        "Kontentni yashirish",
+        "Kontentni tahrirlash imkoni"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 54,
+      "question": "draggable atributi qaysi qiymatlarni qabul qiladi?",
+      "options": [
+        "yes, no",
+        "true, false, auto",
+        "on, off",
+        "1, 0"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 55,
+      "question": "<canvas> tegi vazifasi?",
+      "options": [
+        "Video qo'shish",
+        "Rasmlarni ko'rsatish",
+        "JavaScript bilan grafikalar chizish",
+        "Matn yozish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 56,
+      "question": "SVG nima?",
+      "options": [
+        "Raster grafikalar",
+        "Vektor grafikalar formati",
+        "Video format",
+        "Audio format"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 57,
+      "question": "<template> tegi vazifasi?",
+      "options": [
+        "Yashirin HTML saqlash",
+        "Ko'rinadigan kontent",
+        "CSS uchun",
+        "JavaScript uchun"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 58,
+      "question": "Web Workers API nima uchun?",
+      "options": [
+        "Rasm yuklash",
+        "Background threadlarda kod",
+        "Matn yozish",
+        "CSS qo'shish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 59,
+      "question": "Geolocation API imkoniyati?",
+      "options": [
+        "Joylashuvni aniqlash",
+        "Rasm yuklash",
+        "Video qo'shish",
+        "Matn tahrirlash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 60,
+      "question": "<picture> tegi vazifasi?",
+      "options": [
+        "Video",
+        "Responsive rasmlar",
+        "Audio",
+        "Matn"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 61,
+      "question": "srcset atributi nima uchun?",
+      "options": [
+        "Matn manbasi",
+        "Video manbasi",
+        "Audio manbasi",
+        "Turli o'lchamdagi rasmlar"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 62,
+      "question": "loading='lazy' atributi vazifasi?",
+      "options": [
+        "Rasmlarni kerak bo'lganda yuklash",
+        "Darhol yuklash",
+        "Rasmni o'chirish",
+        "Rasmni yashirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 63,
+      "question": "<details> va <summary> teglari vazifasi?",
+      "options": [
+        "Ochiluvchi/yopiluvchan kontent",
+        "Jadval yaratish",
+        "Forma yaratish",
+        "Havola yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 64,
+      "question": "<dialog> tegi nima yaratadi?",
+      "options": [
+        "Oddiy div",
+        "Modal oyna",
+        "Forma",
+        "Jadval"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 65,
+      "question": "autocomplete atributi vazifasi?",
+      "options": [
+        "Rang o'zgartirish",
+        "Avtomatik to'ldirishni boshqarish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 66,
+      "question": "pattern atributi nima uchun?",
+      "options": [
+        "Hajm belgilash",
+        "Rang belgilash",
+        "Input uchun regex pattern",
+        "Shrift belgilash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 67,
+      "question": "Semantic HTML nima?",
+      "options": [
+        "Faqat table ishlatish",
+        "Faqat div ishlatish",
+        "Faqat span ishlatish",
+        "Ma'noli teglardan foydalanish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 68,
+      "question": "ARIA atributlari vazifasi?",
+      "options": [
+        "JavaScript uchun",
+        "CSS uchun",
+        "Accessibility uchun",
+        "Rasmlar uchun"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 69,
+      "question": "role atributi vazifasi?",
+      "options": [
+        "Element rolini belgilash",
+        "Element rangini",
+        "Element hajmini",
+        "Element joylashuvini"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 70,
+      "question": "tabindex atributi nima qiladi?",
+      "options": [
+        "Tab tartibini belgilash",
+        "Rang belgilash",
+        "Hajm belgilash",
+        "Shrift belgilash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 71,
+      "question": "<base> tegi vazifasi?",
+      "options": [
+        "Asosiy URL belgilash",
+        "Rasm yuklash",
+        "Matn yozish",
+        "Jadval yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 72,
+      "question": "<noscript> tegi qachon ishlaydi?",
+      "options": [
+        "JavaScript o'chirilgan bo'lsa",
+        "CSS o'chirilgan bo'lsa",
+        "HTML o'chirilgan bo'lsa",
+        "Hech qachon"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 73,
+      "question": "defer atributi <script> da nima qiladi?",
+      "options": [
+        "Darhol ishlatadi",
+        "Sahifa yuklanganda ishlatadi",
+        "Skriptni o'chiradi",
+        "Skriptni yashiradi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 74,
+      "question": "async atributi <script> da vazifasi?",
+      "options": [
+        "Skriptni o'chirish",
+        "Sinxron yuklash",
+        "Asinxron yuklash",
+        "Skriptni yashirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 75,
+      "question": "<meta name='viewport'> nima uchun muhim?",
+      "options": [
+        "Ranglar uchun",
+        "Responsive dizayn uchun",
+        "Shriftlar uchun",
+        "Rasmlar uchun"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 76,
+      "question": "Open Graph protokoli vazifasi?",
+      "options": [
+        "Video qo'shish",
+        "Rasm yuklash",
+        "Ijtimoiy tarmoqlarda ko'rsatish",
+        "Audio qo'shish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 77,
+      "question": "Microdata nima?",
+      "options": [
+        "Kichik rasmlar",
+        "Strukturalangan ma'lumotlar",
+        "Kichik matnlar",
+        "Kichik videolar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 78,
+      "question": "itemscope va itemtype atributlari vazifasi?",
+      "options": [
+        "Rasmlar uchun",
+        "CSS uchun",
+        "JavaScript uchun",
+        "Schema.org microdata"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 79,
+      "question": "<progress> tegi nima ko'rsatadi?",
+      "options": [
+        "Matnni",
+        "Jarayon progressini",
+        "Rasmni",
+        "Videoni"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 80,
+      "question": "<meter> tegi vazifasi?",
+      "options": [
+        "Vaqtni ko'rsatish",
+        "Diapazonidagi qiymatni ko'rsatish",
+        "Sanani ko'rsatish",
+        "Matnni ko'rsatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 81,
+      "question": "<time> tegi vazifasi?",
+      "options": [
+        "Video qo'shish",
+        "Faqat matn yozish",
+        "Rasm qo'shish",
+        "Vaqt va sanani semantic belgilash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 82,
+      "question": "datetime atributi qaysi tegda?",
+      "options": [
+        "<time>",
+        "<div>",
+        "<span>",
+        "<p>"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 83,
+      "question": "<mark> tegi nima qiladi?",
+      "options": [
+        "Matnni ko'rsatadi",
+        "Matnni o'chiradi",
+        "Matnni yashiradi",
+        "Matnni belgilaydi (highlight)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 84,
+      "question": "<wbr> tegi vazifasi?",
+      "options": [
+        "Matnni yashirish",
+        "Yangi qator",
+        "Matnni o'chirish",
+        "So'z buzilish nuqtasi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 85,
+      "question": "<ruby> tegi vazifasi?",
+      "options": [
+        "Xitoy/Yapon alifbosi izohlar",
+        "Oddiy matn",
+        "Rasmlar",
+        "Videolar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 86,
+      "question": "<bdi> tegi nima uchun?",
+      "options": [
+        "Tagiga chizilgan",
+        "Qalin matn",
+        "Qiyshiq matn",
+        "Bi-directional izolyatsiya"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 87,
+      "question": "spellcheck atributi vazifasi?",
+      "options": [
+        "Imlo tekshiruvini boshqarish",
+        "Rang o'zgartirish",
+        "Hajm o'zgartirish",
+        "Shrift o'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 88,
+      "question": "translate atributi vazifasi?",
+      "options": [
+        "Tarjima qilish kerakligini",
+        "Matnni ko'chirish",
+        "Matnni o'chirish",
+        "Matnni yashirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 89,
+      "question": "hidden atributi nima qiladi?",
+      "options": [
+        "Elementni o'chiradi",
+        "Elementni ko'rsatadi",
+        "Elementni yashiradi",
+        "Elementni nusxalaydi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 90,
+      "question": "Intersection Observer API imkoniyati?",
+      "options": [
+        "Viewport da ko'rinishni kuzatish",
+        "Rasm yuklash",
+        "Matn yozish",
+        "Video qo'shish"
+      ],
+      "correct": 0
+    }
+  ]
+}

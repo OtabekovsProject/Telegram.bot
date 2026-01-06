@@ -1,0 +1,996 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "question": "JavaScript nima uchun ishlatiladi?",
+      "options": [
+        "Veb-sahifalarga interaktivlik qo'shish",
+        "Faqat dizayn",
+        "Faqat ma'lumotlar bazasi",
+        "Faqat server"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 2,
+      "question": "console.log() nima qiladi?",
+      "options": [
+        "Faylni saqlaydi",
+        "Konsolga chiqaradi",
+        "Ma'lumotni o'chiradi",
+        "Rangni o'zgartiradi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "question": "let va var o'rtasidagi farq?",
+      "options": [
+        "let block scope, var function scope",
+        "Farqi yo'q",
+        "let eski, var yangi",
+        "let global, var lokal"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 4,
+      "question": "const o'zgaruvchi nimani bildiradi?",
+      "options": [
+        "O'zgaruvchan qiymat",
+        "O'zgarmas qiymat",
+        "Global o'zgaruvchi",
+        "Lokal o'zgaruvchi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "question": "JavaScript ma'lumot turlari?",
+      "options": [
+        "Faqat boolean",
+        "Faqat string",
+        "Faqat number",
+        "string, number, boolean, object"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 6,
+      "question": "typeof operatori nima qiladi?",
+      "options": [
+        "Nusxalaydi",
+        "Qiymatni o'zgartiradi",
+        "O'chiradi",
+        "Ma'lumot turini qaytaradi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 7,
+      "question": "== va === o'rtasidagi farq?",
+      "options": [
+        "Ikkalasi bir xil",
+        "Farqi yo'q",
+        "== qat'iy taqqoslash",
+        "=== qat'iy taqqoslash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 8,
+      "question": "if statement vazifasi?",
+      "options": [
+        "Funksiya",
+        "Takrorlash",
+        "Shartli bajarish",
+        "O'zgaruvchi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 9,
+      "question": "for loop vazifasi?",
+      "options": [
+        "O'zgaruvchi",
+        "Shartli bajarish",
+        "Funksiya",
+        "Takrorlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 10,
+      "question": "function qanday e'lon qilinadi?",
+      "options": [
+        "func name() {}",
+        "function name() {}",
+        "def name() {}",
+        "fn name() {}"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "question": "return kalit so'zi vazifasi?",
+      "options": [
+        "O'zgaruvchi yaratish",
+        "Funksiyani to'xtatish",
+        "Qiymat qaytarish",
+        "Loop yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "question": "Array qanday yaratiladi?",
+      "options": [
+        "[]",
+        "{}",
+        "()",
+        "||"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "question": "Object qanday yaratiladi?",
+      "options": [
+        "[]",
+        "{}",
+        "()",
+        "||"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "question": "Array elementiga qanday murojaat qilinadi?",
+      "options": [
+        "arr[index]",
+        "arr.index",
+        "arr(index)",
+        "arr{index}"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 15,
+      "question": "push() metodi nima qiladi?",
+      "options": [
+        "Uzunlikni qaytaradi",
+        "Boshidan element olib tashlaydi",
+        "Oxiriga element qo'shadi",
+        "Massivni tozalaydi"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 16,
+      "question": "pop() metodi nima qiladi?",
+      "options": [
+        "Massivni tozalaydi",
+        "Boshiga element qo'shadi",
+        "Uzunlikni qaytaradi",
+        "Oxiridan element olib tashlaydi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 17,
+      "question": "String metodlaridan biri?",
+      "options": [
+        "push()",
+        "toUpperCase()",
+        "pop()",
+        "shift()"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 18,
+      "question": "length xususiyati nima qaytaradi?",
+      "options": [
+        "O'rtasini",
+        "Birinchi elementni",
+        "Oxirgi elementni",
+        "Uzunlikni"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 19,
+      "question": "null va undefined farqi?",
+      "options": [
+        "Teskari",
+        "Farqi yo'q",
+        "null yangi, undefined eski",
+        "null - ataylab bo'sh, undefined - e'lon qilinmagan"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 20,
+      "question": "true va false nimalar?",
+      "options": [
+        "Boolean qiymatlar",
+        "String qiymatlar",
+        "Number qiymatlar",
+        "Object qiymatlar"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 21,
+      "question": "NaN nima?",
+      "options": [
+        "Number and Null",
+        "Null and None",
+        "New Array Number",
+        "Not a Number"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 22,
+      "question": "isNaN() funksiyasi vazifasi?",
+      "options": [
+        "Number emasligini tekshirish",
+        "Null tekshirish",
+        "Undefined tekshirish",
+        "String tekshirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 23,
+      "question": "parseInt() funksiyasi vazifasi?",
+      "options": [
+        "Stringni o'chirish",
+        "Numberga qo'shish",
+        "Stringni integer ga o'girish",
+        "Objectga o'girish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 24,
+      "question": "parseFloat() funksiyasi vazifasi?",
+      "options": [
+        "Objectga o'girish",
+        "Integerga o'girish",
+        "Stringni o'chirish",
+        "Stringni float ga o'girish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 25,
+      "question": "Math.random() nima qaytaradi?",
+      "options": [
+        "0 dan 1 gacha tasodifiy son",
+        "1 dan 10 gacha",
+        "0 dan 100 gacha",
+        "Musbat butun son"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 26,
+      "question": "Math.floor() vazifasi?",
+      "options": [
+        "Pastga yaxlitlash",
+        "Yuqoriga yaxlitlash",
+        "Qo'shish",
+        "Ayirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 27,
+      "question": "Math.ceil() vazifasi?",
+      "options": [
+        "Yuqoriga yaxlitlash",
+        "Pastga yaxlitlash",
+        "Qo'shish",
+        "Ayirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 28,
+      "question": "Date objekti vazifasi?",
+      "options": [
+        "Sana va vaqt bilan ishlash",
+        "Stringlar bilan ishlash",
+        "Raqamlar bilan ishlash",
+        "Massivlar bilan ishlash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 29,
+      "question": "getElementById() metodi vazifasi?",
+      "options": [
+        "Tag bo'yicha topish",
+        "Class bo'yicha topish",
+        "ID bo'yicha element topish",
+        "Hamma elementlarni topish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 30,
+      "question": "querySelector() metodi vazifasi?",
+      "options": [
+        "Faqat class topish",
+        "ID bo'yicha topish",
+        "CSS selector bo'yicha topish",
+        "Faqat tag topish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 31,
+      "question": "addEventListener() metodi vazifasi?",
+      "options": [
+        "Element qo'shish",
+        "Hodisa tinglovchi qo'shish",
+        "Atribut qo'shish",
+        "Class qo'shish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 32,
+      "question": "innerHTML xususiyati vazifasi?",
+      "options": [
+        "Atributlarni",
+        "Matn kontentni",
+        "HTML kontentni o'zgartirish",
+        "Stillarni"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 33,
+      "question": "textContent xususiyati vazifasi?",
+      "options": [
+        "Matn kontentni o'zgartirish",
+        "HTML kontentni",
+        "Atributlarni",
+        "Stillarni"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 34,
+      "question": "classList.add() vazifasi?",
+      "options": [
+        "Class qo'shish",
+        "Class o'chirish",
+        "Class toggle qilish",
+        "Class tekshirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 35,
+      "question": "classList.remove() vazifasi?",
+      "options": [
+        "Class toggle qilish",
+        "Class qo'shish",
+        "Class o'chirish",
+        "Class tekshirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 36,
+      "question": "style xususiyati vazifasi?",
+      "options": [
+        "HTML o'zgartirish",
+        "Class qo'shish",
+        "Inline stil o'zgartirish",
+        "Atribut qo'shish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 37,
+      "question": "setTimeout() funksiyasi vazifasi?",
+      "options": [
+        "Kechiktirib bajarish",
+        "Takrorlab bajarish",
+        "Darhol bajarish",
+        "To'xtatish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 38,
+      "question": "setInterval() funksiyasi vazifasi?",
+      "options": [
+        "Kechiktirib bajarish",
+        "Takrorlab bajarish",
+        "Darhol bajarish",
+        "To'xtatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 39,
+      "question": "JSON.stringify() vazifasi?",
+      "options": [
+        "Numberga o'girish",
+        "Stringni objectga",
+        "Arrayni stringga",
+        "Objectni stringga o'girish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 40,
+      "question": "JSON.parse() vazifasi?",
+      "options": [
+        "Objectni stringga",
+        "Stringni objectga o'girish",
+        "Arrayni stringga",
+        "Numberga o'girish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 41,
+      "question": "try-catch nima uchun?",
+      "options": [
+        "O'zgaruvchi yaratish",
+        "Loop yaratish",
+        "Funksiya yaratish",
+        "Xatolarni ushlash"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 42,
+      "question": "throw kalit so'zi vazifasi?",
+      "options": [
+        "Qiymat qaytarish",
+        "Xato tashlash",
+        "Funksiya chaqirish",
+        "O'zgaruvchi yaratish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 43,
+      "question": "break kalit so'zi vazifasi?",
+      "options": [
+        "Qiymat qaytarish",
+        "Funksiyadan chiqish",
+        "Loopdan chiqish",
+        "Xato tashlash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 44,
+      "question": "continue kalit so'zi vazifasi?",
+      "options": [
+        "Loop iteratsiyasini o'tkazish",
+        "Loopdan chiqish",
+        "Qiymat qaytarish",
+        "Xato tashlash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 45,
+      "question": "switch statement vazifasi?",
+      "options": [
+        "Ko'p shartli tanlov",
+        "Loop yaratish",
+        "Funksiya yaratish",
+        "O'zgaruvchi yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 46,
+      "question": "while loop vazifasi?",
+      "options": [
+        "Shart to'g'ri bo'lguncha takrorlash",
+        "Aniq marta takrorlash",
+        "Funksiya yaratish",
+        "O'zgaruvchi yaratish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 47,
+      "question": "do-while loop xususiyati?",
+      "options": [
+        "Hech qachon bajarilmaydi",
+        "Kamida bir marta bajariladi",
+        "Faqat 2 marta",
+        "Faqat 3 marta"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 48,
+      "question": "splice() metodi vazifasi?",
+      "options": [
+        "Object yaratish",
+        "String yaratish",
+        "Array elementlarini o'zgartirish",
+        "Number yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 49,
+      "question": "slice() metodi vazifasi?",
+      "options": [
+        "Array qismini nusxalash",
+        "Elementni o'chirish",
+        "Element qo'shish",
+        "Arrayni tozalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 50,
+      "question": "join() metodi vazifasi?",
+      "options": [
+        "Qo'shish",
+        "Stringni arrayga",
+        "Arrayni stringga birlashtirish",
+        "O'chirish"
+      ],
+      "correct": 2
+    }
+  ],
+  "difficult": [
+    {
+      "id": 51,
+      "question": "Closure nima?",
+      "options": [
+        "Funksiya va uning lexical environment",
+        "Faqat funksiya",
+        "Faqat o'zgaruvchi",
+        "Faqat object"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 52,
+      "question": "Event delegation nima?",
+      "options": [
+        "Hech qanday",
+        "Har bir elementda alohida",
+        "Parent elementda hodisani ushlash",
+        "Global hodisa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 53,
+      "question": "Prototype chain nima?",
+      "options": [
+        "Obyektlar meros zanjiri",
+        "Massivlar zanjiri",
+        "Funksiyalar zanjiri",
+        "Stringlar zanjiri"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 54,
+      "question": "Arrow function va regular function farqi?",
+      "options": [
+        "Faqat ishlash tezligi",
+        "Farqi yo'q",
+        "Faqat sintaksis",
+        "this binding farqi"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 55,
+      "question": "Promise nima?",
+      "options": [
+        "Sinxron operatsiyalar",
+        "Asinxron operatsiyalar uchun",
+        "Faqat loop",
+        "Faqat funksiya"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 56,
+      "question": "async/await nima?",
+      "options": [
+        "Yangi operator",
+        "Yangi loop turi",
+        "Yangi o'zgaruvchi",
+        "Promise bilan ishlashni soddalashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 57,
+      "question": "Event bubbling nima?",
+      "options": [
+        "Pastga tarqalishi",
+        "Hodisaning yuqoriga tarqalishi",
+        "Hech qayerga tarqalmasligi",
+        "Global tarqalishi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 58,
+      "question": "Event capturing nima?",
+      "options": [
+        "Hodisaning pastga tarqalishi",
+        "Yuqoriga tarqalishi",
+        "Hech qayerga tarqalmasligi",
+        "Global tarqalishi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 59,
+      "question": "preventDefault() metodi vazifasi?",
+      "options": [
+        "Default harakatni oldini olish",
+        "Hodisani to'xtatish",
+        "Hodisani boshlash",
+        "Hodisani o'chirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 60,
+      "question": "stopPropagation() metodi vazifasi?",
+      "options": [
+        "Hodisani boshlash",
+        "Hodisa tarqalishini to'xtatish",
+        "Hodisani o'chirish",
+        "Default harakatni to'xtatish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 61,
+      "question": "Hoisting nima?",
+      "options": [
+        "O'zgaruvchi/funksiya ko'tarilishi",
+        "Pastga tushishi",
+        "O'chirilishi",
+        "Nusxalanishi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 62,
+      "question": "Temporal Dead Zone nima?",
+      "options": [
+        "var uchun zona",
+        "let/const o'zgaruvchi ishlatilmaydigan zona",
+        "Funksiya uchun zona",
+        "Object uchun zona"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 63,
+      "question": "Spread operator vazifasi?",
+      "options": [
+        "Array/objectni yoyish",
+        "Qo'shish",
+        "Ayirish",
+        "Ko'paytirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 64,
+      "question": "Rest parameter vazifasi?",
+      "options": [
+        "Birinchi argumentni olish",
+        "Qolgan argumentlarni to'plash",
+        "Oxirgisini olish",
+        "Hamma argumentlarni o'chirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 65,
+      "question": "Destructuring nima?",
+      "options": [
+        "Array/objectdan qiymat ajratish",
+        "Birlashtirish",
+        "O'chirish",
+        "Nusxalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 66,
+      "question": "map() metodi vazifasi?",
+      "options": [
+        "Topish",
+        "Filtrlash",
+        "Yig'ish",
+        "Yangi array yaratish (transformatsiya)"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 67,
+      "question": "filter() metodi vazifasi?",
+      "options": [
+        "Shartga mos elementlarni filtrlash",
+        "O'zgartirish",
+        "Yig'ish",
+        "Topish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 68,
+      "question": "reduce() metodi vazifasi?",
+      "options": [
+        "Arrayni bitta qiymatga qisqartirish",
+        "Kengaytirish",
+        "Filtrlash",
+        "O'zgartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 69,
+      "question": "forEach() metodi vazifasi?",
+      "options": [
+        "Har bir element uchun funksiya bajarish",
+        "Yangi array yaratish",
+        "Filtrlash",
+        "Qisqartirish"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 70,
+      "question": "find() metodi vazifasi?",
+      "options": [
+        "Hammasini topish",
+        "Shartga mos birinchi elementni topish",
+        "Indeksni topish",
+        "Yo'q qilish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 71,
+      "question": "findIndex() metodi vazifasi?",
+      "options": [
+        "Hammasini topish",
+        "Elementni topish",
+        "Shartga mos birinchi element indeksini topish",
+        "O'chirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 72,
+      "question": "some() metodi vazifasi?",
+      "options": [
+        "Kamida bitta element shartga mos keladimi",
+        "Hammasi mos kelishi",
+        "Hech biri mos kelmasligi",
+        "Aniq 5 ta mos kelishi"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 73,
+      "question": "every() metodi vazifasi?",
+      "options": [
+        "Kamida bitta mos kelishi",
+        "Hamma elementlar shartga mos keladimi",
+        "Hech biri mos kelmasligi",
+        "Aniq yarmi mos kelishi"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 74,
+      "question": "Object.keys() vazifasi?",
+      "options": [
+        "Juftlarni array qilish",
+        "Qiymatlarni array qilish",
+        "Object kalitlarini array qilish",
+        "O'chirish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 75,
+      "question": "Object.values() vazifasi?",
+      "options": [
+        "O'chirish",
+        "Kalitlarni array qilish",
+        "Juftlarni array qilish",
+        "Object qiymatlarini array qilish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 76,
+      "question": "Object.entries() vazifasi?",
+      "options": [
+        "O'chirish",
+        "Faqat kalitlar",
+        "Faqat qiymatlar",
+        "Kalit-qiymat juftlarini array qilish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 77,
+      "question": "Object.assign() vazifasi?",
+      "options": [
+        "Nusxalash",
+        "Ajratish",
+        "O'chirish",
+        "Objectlarni birlashtirish"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 78,
+      "question": "Object.freeze() vazifasi?",
+      "options": [
+        "Objectni o'zgarmas qilish",
+        "Muzlatish",
+        "O'chirish",
+        "Nusxalash"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 79,
+      "question": "Object.seal() vazifasi?",
+      "options": [
+        "O'chirishni taqiqlash",
+        "O'zgartirishni taqiqlash",
+        "Yangi xususiyat qo'shishni taqiqlash",
+        "Hech narsa"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 80,
+      "question": "Symbol ma'lumot turi vazifasi?",
+      "options": [
+        "Number yaratish",
+        "String yaratish",
+        "Noyob identifikator yaratish",
+        "Boolean yaratish"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 81,
+      "question": "WeakMap va Map farqi?",
+      "options": [
+        "Farqi yo'q",
+        "WeakMap garbage collection uchun",
+        "WeakMap tezroq",
+        "Map tezroq"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 82,
+      "question": "WeakSet va Set farqi?",
+      "options": [
+        "WeakSet garbage collection uchun",
+        "Farqi yo'q",
+        "WeakSet tezroq",
+        "Set tezroq"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 83,
+      "question": "Proxy nima?",
+      "options": [
+        "Server proxy",
+        "Network proxy",
+        "Object operatsiyalarini tutish",
+        "DNS proxy"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 84,
+      "question": "Reflect API vazifasi?",
+      "options": [
+        "Aks ettirish",
+        "Object operatsiyalari uchun metodlar",
+        "Nusxalash",
+        "O'chirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 85,
+      "question": "Generator function nima?",
+      "options": [
+        "Pause qilinadigan funksiya",
+        "Oddiy funksiya",
+        "Arrow funksiya",
+        "Async funksiya"
+      ],
+      "correct": 0
+    },
+    {
+      "id": 86,
+      "question": "Iterator protocol nima?",
+      "options": [
+        "FTP protokol",
+        "Network protokol",
+        "HTTP protokol",
+        "Iteratsiya uchun protokol"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 87,
+      "question": "for...of loop vazifasi?",
+      "options": [
+        "Faqat array",
+        "Object ustida loop",
+        "Iterable obyektlar ustida loop",
+        "Faqat string"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 88,
+      "question": "for...in loop vazifasi?",
+      "options": [
+        "Faqat string",
+        "Array qiymatlari",
+        "Faqat number",
+        "Object kalitlari ustida loop"
+      ],
+      "correct": 3
+    },
+    {
+      "id": 89,
+      "question": "Optional chaining (?.) vazifasi?",
+      "options": [
+        "Qo'shish",
+        "Xavfsiz xususiyat olish",
+        "Ayirish",
+        "Ko'paytirish"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 90,
+      "question": "Nullish coalescing (??) vazifasi?",
+      "options": [
+        "Faqat false",
+        "Faqat null",
+        "Faqat undefined",
+        "null/undefined uchun default qiymat"
+      ],
+      "correct": 3
+    }
+  ]
+}
